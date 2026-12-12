@@ -2,7 +2,7 @@
 
 **Hi, I'm Ana.** I'm a hands-on marketer working with both e-commerce and B2B: paid media, content, search, creative and the data underneath. I build the systems behind that work, using AI where it saves real time and keeping a person on every decision that matters. Each project here started as a tool I needed, and has been rebuilt with sample data so you can run it yourself.
 
-`01`–`06` shipped for a real e-commerce store, then got rebuilt with sample data so you can run them. `07` is live at [pixelflipping.com](https://pixelflipping.com).
+`01`–`06` shipped for a real e-commerce store. `07` is live at [pixelflipping.com](https://pixelflipping.com).
 
 ### `$ ls projects/`
 
