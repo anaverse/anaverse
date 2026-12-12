@@ -1,6 +1,6 @@
 <img src="assets/hero.svg" alt="Ana Doliveira: marketer who builds the systems behind the marketing" width="100%">
 
-The first six shipped for a real e-commerce store, then got rebuilt with sample data so you can run them.
+`01`–`06` shipped for a real e-commerce store, then got rebuilt with sample data so you can run them. `07` is live at [pixelflipping.com](https://pixelflipping.com).
 
 ### `$ ls projects/`
 
@@ -12,6 +12,7 @@ The first six shipped for a real e-commerce store, then got rebuilt with sample 
 | `04` | [**shopify-delivery-demand-map**](https://github.com/anaverse/shopify-delivery-demand-map) | ZIP-level delivery zones with a Shopify order heatmap. Order counts and revenue by ZIP, no customer records. |
 | `05` | [**ai-ugc-ad-pipeline**](https://github.com/anaverse/ai-ugc-ad-pipeline) | Brief → script → avatar → voice → video → QA, with a human approval at every step. |
 | `06` | [**marketing-agent-ops**](https://github.com/anaverse/marketing-agent-ops) | Agents grounded in store data, a QA gate on every draft, and a log of each run's sources and cost. |
+| `07` | [**pixelflipping**](https://github.com/anaverse/pixelflipping) | Free image converter and editor that runs entirely in the browser: HEIC, JPG, PNG, WEBP, AVIF, resize, upscale, metadata removal. Nothing is uploaded. Live at [pixelflipping.com](https://pixelflipping.com). |
 
 ### `$ ls built-on-jev/`
 
@@ -19,14 +20,8 @@ Built with early access to [Jev](https://typesafe.ai/blog/introducing-system-one
 
 | | Project | What it does |
 |---|---|---|
-| `07` | [**ai-search-fanout-audit**](https://github.com/anaverse/ai-search-fanout-audit) | FanOut: checks every page of a site against the sub-questions AI search asks about a topic, and marks each one answered, mentioned or not covered. |
-| `08` | [**shopify-catalog-organizer**](https://github.com/anaverse/shopify-catalog-organizer) | Breadcrumb: suggests the right category for every product with a probability you can check, and a person approves each move before the CSV export. |
-
-### `$ ls shipped/`
-
-| | Project | What it does |
-|---|---|---|
-| `09` | [**pixelflipping**](https://github.com/anaverse/pixelflipping) | A free image converter and editor that runs entirely in the browser: HEIC, JPG, PNG, WEBP, AVIF and more, with resize, upscale and metadata removal. Nothing is uploaded. Live at [pixelflipping.com](https://pixelflipping.com). |
+| `08` | [**ai-search-fanout-audit**](https://github.com/anaverse/ai-search-fanout-audit) | FanOut: checks every page of a site against the sub-questions AI search asks about a topic, and marks each one answered, mentioned or not covered. |
+| `09` | [**shopify-catalog-organizer**](https://github.com/anaverse/shopify-catalog-organizer) | Breadcrumb: suggests the right category for every product with a probability you can check, and a person approves each move before the CSV export. |
 
 ### `$ cat how-i-work.md`
 
