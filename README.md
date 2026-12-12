@@ -22,6 +22,12 @@ Built with early access to [Jev](https://typesafe.ai/blog/introducing-system-one
 | `07` | [**ai-search-fanout-audit**](https://github.com/anaverse/ai-search-fanout-audit) | FanOut: checks every page of a site against the sub-questions AI search asks about a topic, and marks each one answered, mentioned or not covered. |
 | `08` | [**shopify-catalog-organizer**](https://github.com/anaverse/shopify-catalog-organizer) | Breadcrumb: suggests the right category for every product with a probability you can check, and a person approves each move before the CSV export. |
 
+### `$ ls shipped/`
+
+| | Project | What it does |
+|---|---|---|
+| `09` | [**pixelflipping**](https://github.com/anaverse/pixelflipping) | A free image converter and editor that runs entirely in the browser: HEIC, JPG, PNG, WEBP, AVIF and more, with resize, upscale and metadata removal. Nothing is uploaded. Live at [pixelflipping.com](https://pixelflipping.com). |
+
 ### `$ cat how-i-work.md`
 
 - **Customer insight first.** Reviews, comments and search language before any script or ad.
