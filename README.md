@@ -1,6 +1,6 @@
 <img src="assets/hero.svg" alt="Ana Doliveira: marketer who builds the systems behind the marketing" width="100%">
 
-**Hi, I'm Ana.** I'm a hands-on marketer working with both e-commerce and B2B: paid media, content, search, creative and the data underneath. I build the systems behind that work, using AI where it saves real time and keeping a person on every decision that matters. Each project here started as a tool I needed, and has been rebuilt with sample data so you can run it yourself.
+**Hi, I'm Ana.** ⚠️ Curious marketer. Do not show me a manual process. I will build a system for it, name it something cute, and tell you about it whether you ask or not. Works in e-commerce and B2B. Side effects include dashboards, peacock feathers and very organized catalogs.
 
 `01`–`06` shipped for a real e-commerce store. `07` is live at [pixelflipping.com](https://pixelflipping.com).
 
